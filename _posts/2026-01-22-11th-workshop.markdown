@@ -71,6 +71,7 @@ og_image: /assets/images/ws-11-sns.png
 
 {% include button.html sentence="参加登録システム（Convia）" url="https://convia.app/events/theoretical-immunology/4" %}
 
+- 参加登録期限：2027年1月15日（**懇親会の参加登録は2026年12月31日まで**）
 - ワークショップに関連する情報を noreply\[at\]convia.app よりお送りいたしますので受信設定をお願いいたします。
 - ご登録いただいた情報は、第１１回理論免疫学ワークショップに関する手続きと、名古屋大学大学院理学研究科・異分野融合生物学研究室（iBLab）に関連する研究集会等の案内に利用いたします。
 - 登録に関するお問い合わせは[＜Contact＞](/contact)からご連絡ください。
