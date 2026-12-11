@@ -3,7 +3,7 @@ layout: post
 title:  "第１１回理論免疫学ワークショップ"
 description: 第１１回理論免疫学ワークショップの開催概要です。第１１回理論免疫学ワークショップの概要は決定次第更新いたします。
 date:   2026-01-22 12:00:00 +0900
-last_modified_at: 2026-12-10 12:00:00 +0900
+last_modified_at: 2026-12-11 12:00:00 +0900
 categories: workshop next
 permalink: /11th-workshop/
 eventdate: "2027年1月18日-20日"
@@ -90,6 +90,27 @@ og_image: /assets/images/ws-11-sns.png
 {{ page.eventplace }}  
 
 <iframe src="https://maps.google.com/maps?output=embed&q=仙台商工会議所+宮城県仙台市青葉区本町2-16-12&t=m&z=16" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+## 共催・研究支援
+
+- 科学技術振興機構 戦略的創造研究推進事業（CREST）  
+**複雑生体現象の予測と制御に向けた離散・連続の統合幾何解析の構築と応用**  
+代表者：小林徹也  
+[> 課題のページ](https://sites.google.com/g.ecc.u-tokyo.ac.jp/crest-iga/home)
+
+- 日本学術振興会 科学研究費助成事業（若手研究）  
+**細胞群動態による体細胞モザイクの理解とデータ解析理論の構築**  
+代表者：岩波翔也  
+[> 課題のページ](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-26K18269)
+
+- 名古屋大学高等研究院 名古屋大学研究力強化促進事業若手新分野創成研究ユニット  
+**疾患動態モデリングユニット**  
+代表者：岩波翔也  
+[> 課題のページ](https://www.aip.nagoya-u.ac.jp/ru/menu_b)
+
+- 公益財団法人加藤記念バイオサイエンス振興財団 2026年度（第37回）学会等開催助成  
+**第１１回理論免疫学ワークショップ**  
+代表者：岩波翔也  
 
 {% if site.data.orgmembers.m11th %}
 <h2>実行委員</h2>
